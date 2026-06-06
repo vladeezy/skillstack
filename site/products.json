@@ -1,0 +1,314 @@
+[
+  {
+    "id": "deal-pipeline",
+    "title": "CRE Deal Pipeline Automation",
+    "tagline": "Scrape Crexi, calculate seller financing, blast LOIs via SMS \u2014 all automated.",
+    "description": "Fully automated commercial real estate deal pipeline. Scrapes Crexi daily for multifamily and mobile home park listings, applies your seller-financing formula, syncs a Google Sheets CRM, generates LOI PDFs with your signature, and blasts broker outreach via Twilio SMS.",
+    "price": 99,
+    "category": "Real Estate",
+    "emoji": "\ud83c\udfe2",
+    "color": "#4f8ef7",
+    "tags": [
+      "Real Estate",
+      "Automation",
+      "CRM",
+      "Twilio"
+    ],
+    "bullets": [
+      "Scrapes Crexi daily across any US states",
+      "Seller financing formula: 20% above asking, 10% down, 70% NOI payment",
+      "Google Sheets CRM with 4 tabs: Pipeline, Outreach, Follow-Up, Off Market",
+      "ReportLab LOI PDFs with your signature, uploaded to Google Drive",
+      "Twilio SMS blast to brokers with LOI link attached",
+      "Auto follow-up sequence: Day 3, 7, 10, then every 21 days"
+    ],
+    "for_who": "Commercial real estate investors, wholesalers, syndicators",
+    "file": "deal-pipeline-skill.md"
+  },
+  {
+    "id": "local-seo",
+    "title": "Local SEO Website Builder",
+    "tagline": "Build a complete local service business website that ranks \u2014 in hours.",
+    "description": "Generate a full static website for any trade or service business \u2014 with city landing pages, service pages, schema markup, and Cloudflare Pages deployment. Includes the Google Business Profile setup checklist and a 10-item post-launch SEO checklist.",
+    "price": 99,
+    "category": "Marketing",
+    "emoji": "\ud83d\udd27",
+    "color": "#43c59e",
+    "tags": [
+      "SEO",
+      "Local Business",
+      "Cloudflare",
+      "Website"
+    ],
+    "bullets": [
+      "Homepage, service pages, 40+ city landing pages \u2014 all auto-generated",
+      "LocalBusiness + FAQPage schema markup on every page",
+      "Cloudflare Pages deployment via Wrangler (autonomous, no manual upload)",
+      "Google Business Profile 10-step setup checklist",
+      "Formspree contact form, GA4, Search Console \u2014 all included",
+      "Works for plumbers, roofers, HVAC, electricians, any trade"
+    ],
+    "for_who": "Agencies, freelancers, contractors, local service businesses",
+    "file": "local-seo-skill.md"
+  },
+  {
+    "id": "sms-responder",
+    "title": "SMS Lead Auto-Responder",
+    "tagline": "Auto-reply to every inbound lead. Never miss a text again.",
+    "description": "Set up a Twilio-powered SMS relay that instantly responds to every inbound text, forwards calls to your real phone, and logs all interactions. ~$3\u20135/month in Twilio costs replaces a $300/month answering service.",
+    "price": 99,
+    "category": "Automation",
+    "emoji": "\ud83d\udcf1",
+    "color": "#34d399",
+    "tags": [
+      "Twilio",
+      "SMS",
+      "Leads",
+      "Automation"
+    ],
+    "bullets": [
+      "Instant auto-reply to every inbound SMS \u2014 custom message",
+      "Call forwarding to any phone number",
+      "Works with OpenPhone, Google Voice, any mobile number",
+      "AI triage: different replies based on message keywords",
+      "Setup in under 30 minutes",
+      "~$3\u20135/month total Twilio cost"
+    ],
+    "for_who": "Service businesses, real estate investors, notaries, anyone who gets inbound leads",
+    "file": "sms-responder-skill.md"
+  },
+  {
+    "id": "market-research",
+    "title": "Deep Market Research Analyst",
+    "tagline": "Get a $500/hr consultant-quality market report in minutes.",
+    "description": "Drop any business idea and get a complete market research report \u2014 TAM/SAM/SOM, top 5 competitors with pricing, customer personas, revenue models, go-to-market strategies, and a clear build/don't-build verdict.",
+    "price": 99,
+    "category": "Research",
+    "emoji": "\ud83d\udca1",
+    "color": "#fbbf24",
+    "tags": [
+      "Research",
+      "Competitive Analysis",
+      "Business Ideas",
+      "GTM"
+    ],
+    "bullets": [
+      "TAM/SAM/SOM with methodology and sources",
+      "Top 5 competitors: pricing, traffic, strengths, weaknesses",
+      "2\u20133 customer personas with pain points and willingness to pay",
+      "Revenue model recommendation (SaaS vs. usage-based vs. services)",
+      "Top 3 GTM strategies with specific tactics",
+      "Clear build/validate/don't-build verdict"
+    ],
+    "for_who": "Founders, freelancers, agency owners evaluating new service lines",
+    "file": "market-research-skill.md"
+  },
+  {
+    "id": "youtube-to-blog",
+    "title": "YouTube \u2192 SEO Blog Post Engine",
+    "tagline": "Turn any video into a ranked blog post. Batch convert your entire channel.",
+    "description": "Extract the transcript from any YouTube video, target a keyword, and generate a fully SEO-optimized blog post with schema markup that reads like a human wrote it \u2014 not AI slop. Batch mode converts your entire channel backlog.",
+    "price": 99,
+    "category": "Marketing",
+    "emoji": "\u270d\ufe0f",
+    "color": "#f472b6",
+    "tags": [
+      "SEO",
+      "Content",
+      "YouTube",
+      "Repurpose"
+    ],
+    "bullets": [
+      "YouTube transcript extraction \u2014 one URL is all you need",
+      "Keyword targeting and meta title/description generation",
+      "Proper H1/H2 structure, internal links, external links",
+      "Article + FAQPage schema markup",
+      "Built-in anti-slop rules \u2014 reads like a real person wrote it",
+      "Batch mode: convert your entire channel backlog"
+    ],
+    "for_who": "Content creators, agencies, bloggers, YouTubers wanting organic traffic",
+    "file": "content-repurposer-skill.md"
+  },
+  {
+    "id": "on-demand-app",
+    "title": "On-Demand App MVP Planner",
+    "tagline": "Plan your Uber-style app from idea to App Store \u2014 before writing a line of code.",
+    "description": "Get a complete MVP plan for any on-demand service app \u2014 market validation, tech stack, full feature list, user flows, build cost estimate, App Store checklist, and a city-by-city launch strategy. Kanban board included.",
+    "price": 99,
+    "category": "Product",
+    "emoji": "\ud83d\ude80",
+    "color": "#a78bfa",
+    "tags": [
+      "App",
+      "MVP",
+      "Product Planning",
+      "React Native"
+    ],
+    "bullets": [
+      "Market validation: 10 questions before you build anything",
+      "Full tech stack recommendation with specific libraries",
+      "Feature list: customer app, provider app, admin dashboard",
+      "User flow diagrams ready to share with developers",
+      "App Store submission checklist (Apple + Google)",
+      "City-by-city launch strategy: supply acquisition and demand gen"
+    ],
+    "for_who": "First-time app founders, entrepreneurs with on-demand service ideas",
+    "file": "on-demand-app-skill.md"
+  },
+  {
+    "id": "daily-briefing",
+    "title": "Daily AI News Briefing",
+    "tagline": "90-second AI briefing every morning, tailored to your business.",
+    "description": "A personalized daily AI news briefing delivered to Telegram at 10am. Top AI stories, new tools most people haven't heard of, trending GitHub repos, Hermes skills to consider, and a hand-picked tool recommendation for your specific workflows.",
+    "price": 49,
+    "category": "Productivity",
+    "emoji": "\ud83e\udde0",
+    "color": "#60a5fa",
+    "tags": [
+      "AI News",
+      "Cron",
+      "Telegram",
+      "Productivity"
+    ],
+    "bullets": [
+      "5 top AI stories from the past 24\u201348 hours",
+      "3 new tools most people haven't heard of yet",
+      "Top 10 trending + top 10 newest GitHub repos",
+      "Hermes skills trending in the ecosystem",
+      "Ted's Pick: one specific tool recommendation for YOUR workflows",
+      "Delivered to Telegram, Discord, Slack, or email"
+    ],
+    "for_who": "Founders, executives, agency owners who want to stay ahead of AI",
+    "file": "daily-briefing-skill.md"
+  },
+  {
+    "id": "memory-wiki",
+    "title": "Personal Memory Wiki Builder",
+    "tagline": "Turn your entire AI conversation history into a searchable website.",
+    "description": "Builds a beautiful dark-themed website from all your Hermes session history. Every conversation organized by topic and date, with full chat-bubble detail views. Auto-rebuilds every 6 hours. Runs locally \u2014 your data never leaves your machine.",
+    "price": 49,
+    "category": "Productivity",
+    "emoji": "\ud83d\uddc4\ufe0f",
+    "color": "#94a3b8",
+    "tags": [
+      "Memory",
+      "Wiki",
+      "History",
+      "Productivity"
+    ],
+    "bullets": [
+      "Auto-categorizes every conversation into topics",
+      "Homepage, topic pages, daily log pages, session detail views",
+      "Full chat-bubble view of every conversation",
+      "Smart title generation \u2014 no more raw message dumps",
+      "Auto-rebuilds every 6 hours via cron job",
+      "Runs 100% locally \u2014 your data stays on your machine"
+    ],
+    "for_who": "Hermes Agent users who want to search and browse their AI history",
+    "file": "memory-wiki-skill.md"
+  },
+  {
+    "id": "anti-slop-writing",
+    "title": "Anti-Slop Writing & Content Humanizer",
+    "tagline": "Strip every AI-ism and make your content sound human again.",
+    "description": "Detects and rewrites every hallmark of AI-generated text \u2014 banned phrases, em-dash overuse, passive voice, robotic openers. Works on blog posts, emails, LinkedIn posts, sales copy, and ad copy. Reads like a real person wrote it.",
+    "price": 49,
+    "category": "Marketing",
+    "emoji": "\u270f\ufe0f",
+    "color": "#fb923c",
+    "tags": [
+      "Writing",
+      "Content",
+      "Humanizer",
+      "SEO"
+    ],
+    "bullets": [
+      "Full banned word list: delve, robust, leverage, it's worth noting, and 20+ more",
+      "Em-dash overuse detection and replacement",
+      "Passive voice detection and active rewrite",
+      "Tone matching: casual, professional, direct, conversational",
+      "Before/after examples for blog posts, emails, LinkedIn, and ad copy",
+      "Works on any content \u2014 paste in, get human text back"
+    ],
+    "for_who": "Content creators, agencies, marketers, anyone publishing AI-assisted content",
+    "file": "anti-slop-writing-skill.md"
+  },
+  {
+    "id": "linkedin-scraper",
+    "title": "LinkedIn Profile & Post Analyzer",
+    "tagline": "Find out exactly what content works on LinkedIn \u2014 for you or your competitors.",
+    "description": "Scrapes the last 50-100 posts from any LinkedIn profile, scores them by engagement, identifies winning content patterns, and generates a data-driven content calendar. Also does lead prospecting and competitor analysis.",
+    "price": 99,
+    "category": "Marketing",
+    "emoji": "\ud83d\udd17",
+    "color": "#0ea5e9",
+    "tags": [
+      "LinkedIn",
+      "Content Strategy",
+      "Lead Gen",
+      "Apify"
+    ],
+    "bullets": [
+      "Scrape last 50-100 posts from any LinkedIn profile via Apify",
+      "Engagement scoring: likes, comments, shares per post",
+      "Identify winning content formats: text vs. image vs. video vs. article",
+      "Generate a content calendar based on proven patterns",
+      "Competitor analysis: compare your stats vs. any profile",
+      "Export to CSV or Google Sheets"
+    ],
+    "for_who": "Founders, marketers, agencies, and B2B sales teams who post on LinkedIn",
+    "file": "linkedin-scraper-skill.md"
+  },
+  {
+    "id": "gohighlevel-setup",
+    "title": "GoHighLevel Business Setup Automation",
+    "tagline": "Set up a complete GHL account for any client in hours, not days.",
+    "description": "Automates the full GoHighLevel account setup \u2014 CRM pipelines, email and SMS drip sequences, missed call text-back, review request automation, booking pages, and white-label snapshots. Built for agencies who set up GHL for clients.",
+    "price": 99,
+    "category": "Automation",
+    "emoji": "\u26a1",
+    "color": "#f59e0b",
+    "tags": [
+      "GoHighLevel",
+      "CRM",
+      "Agency",
+      "Automation"
+    ],
+    "bullets": [
+      "CRM pipeline setup: stages, custom fields, tags",
+      "7-touch email + SMS lead nurture sequence templates",
+      "Missed call text-back automation",
+      "Review request automation after job completion",
+      "Calendar and booking page configuration",
+      "White-label snapshot creation for reselling"
+    ],
+    "for_who": "Marketing agencies, GHL resellers, consultants who set up CRMs for clients",
+    "file": "gohighlevel-setup-skill.md"
+  },
+  {
+    "id": "cold-outreach",
+    "title": "Cold Email & Outreach Automation",
+    "tagline": "Build targeted prospect lists and send personalized cold email sequences automatically.",
+    "description": "Scrapes leads from Google Maps, LinkedIn, or Apollo. Verifies emails, generates AI-personalized first lines, and runs a multi-touch sequence with reply detection and auto-pause. Tracks open rates, replies, and bounces in Google Sheets.",
+    "price": 99,
+    "category": "Automation",
+    "emoji": "\ud83d\udce7",
+    "color": "#8b5cf6",
+    "tags": [
+      "Cold Email",
+      "Outreach",
+      "Lead Gen",
+      "Automation"
+    ],
+    "bullets": [
+      "Lead list building from Google Maps, LinkedIn, or Apollo",
+      "AI-personalized first lines referencing their website or LinkedIn",
+      "4-touch sequence: intro, value add, follow-up, breakup email",
+      "Auto-pause when prospect replies",
+      "Deliverability best practices: warm-up, SPF/DKIM, sending limits",
+      "Tracking dashboard in Google Sheets: opens, replies, bounces"
+    ],
+    "for_who": "Agencies, B2B founders, consultants, and anyone doing outbound sales",
+    "file": "cold-outreach-skill.md"
+  }
+]

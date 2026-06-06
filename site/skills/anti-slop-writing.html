@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0e18">
+<title>Anti-Slop Writing &amp; Content Humanizer — SkillStack</title>
+<meta name="description" content="Detects and rewrites every hallmark of AI-generated text — banned phrases, em-dash overuse, passive voice, robotic openers. Works on blog posts, emails, LinkedIn posts, sales copy, and ad copy. Reads like a real person wrote it.">
+<meta property="og:title" content="Anti-Slop Writing &amp; Content Humanizer — SkillStack">
+<meta property="og:description" content="Detects and rewrites every hallmark of AI-generated text — banned phrases, em-dash overuse, passive voice, robotic openers. Works on blog posts, emails, LinkedIn posts, sales copy, and ad copy. Reads like a real person wrote it.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#0b0e18!important;color:#e2e8f0!important;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+a{color:#4f8ef7;text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+
+/* NAV */
+.nav{background:#131929;border-bottom:1px solid #1e2d45;padding:0 24px;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px #00000060}
+.nav-inner{max-width:1200px;margin:0 auto;height:60px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-size:20px;font-weight:800;color:#e2e8f0;letter-spacing:-0.5px;text-decoration:none}
+.nav-logo span{color:#4f8ef7}
+.nav-links{display:flex;gap:24px;align-items:center}
+.nav-links a{color:#64748b;font-size:14px;transition:color .15s}
+.nav-links a:hover{color:#e2e8f0;text-decoration:none}
+.nav-cta{background:#4f8ef7;color:#fff!important;padding:8px 18px;border-radius:8px;font-weight:600;font-size:14px}
+.nav-cta:hover{background:#3b7de8;text-decoration:none!important}
+
+/* HERO */
+.hero{max-width:1200px;margin:0 auto;padding:80px 32px 64px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:#4f8ef718;border:1px solid #4f8ef740;color:#4f8ef7;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:6px 14px;border-radius:20px;margin-bottom:24px}
+.hero h1{font-size:56px;font-weight:900;line-height:1.05;color:#f1f5f9;letter-spacing:-1.5px;margin-bottom:20px}
+.hero h1 span{background:linear-gradient(135deg,#4f8ef7,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-sub{font-size:20px;color:#64748b;max-width:580px;margin:0 auto 36px;line-height:1.6}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:#4f8ef7;color:#fff;padding:14px 28px;border-radius:10px;font-weight:700;font-size:16px;transition:all .2s;display:inline-block}
+.btn-primary:hover{background:#3b7de8;transform:translateY(-1px);text-decoration:none;color:#fff}
+.btn-secondary{background:#1a2035;color:#e2e8f0;padding:14px 28px;border-radius:10px;font-weight:600;font-size:16px;border:1px solid #1e2d45;transition:all .2s;display:inline-block}
+.btn-secondary:hover{border-color:#4f8ef7;text-decoration:none;color:#e2e8f0}
+.hero-stats{display:flex;gap:40px;justify-content:center;margin-top:48px;padding-top:40px;border-top:1px solid #1e2d45}
+.stat-item .num{font-size:32px;font-weight:800;color:#e2e8f0}
+.stat-item .lbl{font-size:13px;color:#64748b;margin-top:2px}
+
+/* SECTION */
+.section{max-width:1200px;margin:0 auto;padding:64px 32px}
+.section-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#4f8ef7;margin-bottom:12px}
+.section-title{font-size:36px;font-weight:800;color:#f1f5f9;margin-bottom:8px;letter-spacing:-0.5px}
+.section-sub{font-size:17px;color:#64748b;margin-bottom:40px;line-height:1.6}
+.divider{border:none;border-top:1px solid #1e2d45;margin:0}
+
+/* PRODUCT GRID */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px}
+.product-card{background:#131929;border:1px solid #1e2d45;border-radius:16px;padding:28px;transition:all .2s;display:flex;flex-direction:column;text-decoration:none}
+.product-card:hover{border-color:#4f8ef7;background:#1a2035;transform:translateY(-3px);text-decoration:none}
+.card-top{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px}
+.card-icon{font-size:32px;flex-shrink:0}
+.card-meta{flex:1}
+.card-cat{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.card-title{font-size:17px;font-weight:700;color:#f1f5f9;line-height:1.3}
+.card-tagline{font-size:13px;color:#64748b;line-height:1.5;margin-bottom:16px}
+.card-bullets{list-style:none;margin-bottom:20px;display:flex;flex-direction:column;gap:5px}
+.card-bullets li{font-size:13px;color:#94a3b8;padding-left:18px;position:relative;line-height:1.4}
+.card-bullets li::before{content:"&#10003;";position:absolute;left:0;color:#34d399;font-weight:700;font-size:11px;top:1px}
+.card-footer{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:18px;border-top:1px solid #1e2d45}
+.card-price{font-size:24px;font-weight:800;color:#f1f5f9}
+.card-price span{font-size:14px;color:#64748b;font-weight:400}
+.card-btn{background:#4f8ef7;color:#fff;padding:9px 20px;border-radius:8px;font-weight:600;font-size:13px;transition:all .2s}
+.card-btn:hover{background:#3b7de8;text-decoration:none;color:#fff}
+
+/* BUNDLES */
+.bundles-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px}
+.bundle-card{background:#131929;border:1px solid #1e2d45;border-radius:16px;padding:28px;transition:all .2s}
+.bundle-card:hover{border-color:#4f8ef7;background:#1a2035;transform:translateY(-2px)}
+.bundle-icon{font-size:36px;margin-bottom:12px}
+.bundle-title{font-size:20px;font-weight:800;color:#f1f5f9;margin-bottom:8px}
+.bundle-desc{font-size:14px;color:#64748b;margin-bottom:16px;line-height:1.5}
+.bundle-includes{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.bundle-tag{font-size:11px;background:#1a2035;border:1px solid #1e2d45;color:#94a3b8;padding:3px 10px;border-radius:20px}
+.bundle-footer{display:flex;align-items:center;justify-content:space-between}
+.bundle-price{display:flex;align-items:baseline;gap:8px}
+.bundle-price .new{font-size:28px;font-weight:800;color:#f1f5f9}
+.bundle-price .old{font-size:15px;color:#64748b;text-decoration:line-through}
+.bundle-price .save{font-size:11px;background:#34d39922;color:#34d399;border:1px solid #34d39940;padding:2px 8px;border-radius:10px;font-weight:700}
+
+/* HOW IT WORKS */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.step{background:#131929;border:1px solid #1e2d45;border-radius:14px;padding:24px}
+.step-num{font-size:13px;font-weight:700;color:#4f8ef7;margin-bottom:12px;letter-spacing:1px}
+.step-title{font-size:16px;font-weight:700;color:#f1f5f9;margin-bottom:8px}
+.step-desc{font-size:13px;color:#64748b;line-height:1.6}
+
+/* COMPATIBLE */
+.compat-grid{display:flex;gap:12px;flex-wrap:wrap}
+.compat-badge{background:#131929;border:1px solid #1e2d45;border-radius:10px;padding:12px 20px;display:flex;align-items:center;gap:10px}
+.compat-badge .name{font-size:14px;font-weight:600;color:#e2e8f0}
+.compat-badge .note{font-size:12px;color:#64748b}
+
+/* FAQ */
+.faqs{display:flex;flex-direction:column;gap:12px;max-width:720px}
+.faq{background:#131929;border:1px solid #1e2d45;border-radius:12px;padding:20px 24px}
+.faq-q{font-size:15px;font-weight:700;color:#f1f5f9;margin-bottom:8px}
+.faq-a{font-size:14px;color:#64748b;line-height:1.65}
+
+/* FOOTER */
+.footer{background:#131929;border-top:1px solid #1e2d45;padding:48px 32px 32px}
+.footer-inner{max-width:1200px;margin:0 auto}
+.footer-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:32px;margin-bottom:40px}
+.footer-brand .logo{font-size:20px;font-weight:800;color:#e2e8f0;margin-bottom:8px}
+.footer-brand .logo span{color:#4f8ef7}
+.footer-brand p{font-size:13px;color:#64748b;max-width:280px;line-height:1.6}
+.footer-links h4{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#64748b;margin-bottom:14px}
+.footer-links ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.footer-links li a{font-size:14px;color:#94a3b8;transition:color .15s}
+.footer-links li a:hover{color:#e2e8f0;text-decoration:none}
+.footer-bottom{border-top:1px solid #1e2d45;padding-top:24px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#64748b}
+
+@media(max-width:640px){
+  .hero h1{font-size:36px}
+  .hero-stats{gap:24px}
+  .nav-links{display:none}
+  .footer-top{flex-direction:column}
+}
+</style>
+</head>
+<body style="background:#0b0e18;color:#e2e8f0">
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/index.html"><span>Skill</span>Stack</a>
+    <div class="nav-links">
+      <a href="/index.html#skills">Skills</a>
+      <a href="/index.html#bundles">Bundles</a>
+      <a href="/index.html#how-it-works">How It Works</a>
+      <a href="/index.html#faq">FAQ</a>
+      <a href="/index.html#skills" class="nav-cta">Browse Skills →</a>
+    </div>
+  </div>
+</nav>
+
+<div style="max-width:900px;margin:0 auto;padding:40px 32px">
+
+  <div style="margin-bottom:12px">
+    <a href="/index.html" style="color:#64748b;font-size:13px">← All Skills</a>
+  </div>
+
+  <div style="display:flex;align-items:flex-start;gap:24px;margin-bottom:32px;flex-wrap:wrap">
+    <div style="font-size:56px">✏️</div>
+    <div style="flex:1;min-width:240px">
+      <div style="font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fb923c;margin-bottom:6px">Marketing</div>
+      <h1 style="font-size:32px;font-weight:900;color:#f1f5f9;letter-spacing:-0.5px;margin-bottom:10px">Anti-Slop Writing &amp; Content Humanizer</h1>
+      <p style="font-size:16px;color:#64748b;line-height:1.6">Strip every AI-ism and make your content sound human again.</p>
+    </div>
+    <div style="background:#131929;border:1px solid #1e2d45;border-radius:16px;padding:24px;min-width:220px;text-align:center">
+      <div style="font-size:40px;font-weight:900;color:#f1f5f9;margin-bottom:4px">$49</div>
+      <div style="font-size:13px;color:#64748b;margin-bottom:20px">one-time · instant download</div>
+      <a href="#" style="display:block;background:#fb923c;color:#fff;padding:14px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;transition:opacity .2s" onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">Buy Now →</a>
+      <p style="font-size:11px;color:#64748b;margin-top:12px">Instant .md file download<br>Yours forever · No subscription</p>
+    </div>
+  </div>
+
+  <div style="background:#131929;border:1px solid #1e2d45;border-radius:16px;padding:28px;margin-bottom:24px">
+    <h2 style="font-size:18px;font-weight:700;color:#f1f5f9;margin-bottom:16px">What's included</h2>
+    <ul style="list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px">
+      <li>Full banned word list: delve, robust, leverage, it's worth noting, and 20+ more</li><li>Em-dash overuse detection and replacement</li><li>Passive voice detection and active rewrite</li><li>Tone matching: casual, professional, direct, conversational</li><li>Before/after examples for blog posts, emails, LinkedIn, and ad copy</li><li>Works on any content — paste in, get human text back</li>
+    </ul>
+  </div>
+
+  <div style="background:#131929;border:1px solid #1e2d45;border-radius:16px;padding:28px;margin-bottom:24px">
+    <h2 style="font-size:18px;font-weight:700;color:#f1f5f9;margin-bottom:12px">About this skill</h2>
+    <p style="font-size:15px;color:#94a3b8;line-height:1.7">Detects and rewrites every hallmark of AI-generated text — banned phrases, em-dash overuse, passive voice, robotic openers. Works on blog posts, emails, LinkedIn posts, sales copy, and ad copy. Reads like a real person wrote it.</p>
+  </div>
+
+  <div style="background:#131929;border:1px solid #1e2d45;border-radius:16px;padding:28px;margin-bottom:32px">
+    <h2 style="font-size:18px;font-weight:700;color:#f1f5f9;margin-bottom:8px">Who this is for</h2>
+    <p style="font-size:15px;color:#94a3b8">Content creators, agencies, marketers, anyone publishing AI-assisted content</p>
+  </div>
+
+  <div style="display:flex;gap:12px;align-items:center;padding:20px;background:#131929;border:1px solid #fb923c40;border-radius:12px">
+    <span style="font-size:28px">✏️</span>
+    <div style="flex:1">
+      <div style="font-size:14px;font-weight:600;color:#f1f5f9">Anti-Slop Writing &amp; Content Humanizer</div>
+      <div style="font-size:13px;color:#64748b">$49 · one-time · instant download</div>
+    </div>
+    <a href="#" style="background:#fb923c;color:#fff;padding:10px 22px;border-radius:8px;font-weight:700;font-size:14px;text-decoration:none">Buy Now →</a>
+  </div>
+
+</div>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><span>Skill</span>Stack</div>
+        <p>Plug-and-play AI agent skills built from real workflows. Download, install, run.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Skills</h4>
+        <ul><li><a href="/skills/deal-pipeline.html">CRE Deal Pipeline Automation</a></li><li><a href="/skills/local-seo.html">Local SEO Website Builder</a></li><li><a href="/skills/sms-responder.html">SMS Lead Auto-Responder</a></li><li><a href="/skills/market-research.html">Deep Market Research Analyst</a></li><li><a href="/skills/youtube-to-blog.html">YouTube → SEO Blog Post Engine</a></li><li><a href="/skills/on-demand-app.html">On-Demand App MVP Planner</a></li><li><a href="/skills/daily-briefing.html">Daily AI News Briefing</a></li><li><a href="/skills/memory-wiki.html">Personal Memory Wiki Builder</a></li><li><a href="/skills/anti-slop-writing.html">Anti-Slop Writing & Content Humanizer</a></li><li><a href="/skills/linkedin-scraper.html">LinkedIn Profile & Post Analyzer</a></li><li><a href="/skills/gohighlevel-setup.html">GoHighLevel Business Setup Automation</a></li><li><a href="/skills/cold-outreach.html">Cold Email & Outreach Automation</a></li></ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/index.html#how-it-works">How It Works</a></li>
+          <li><a href="/index.html#faq">FAQ</a></li>
+          <li><a href="/index.html#compat">Compatibility</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SkillStack. Skills for AI agents that actually work.</span>
+      <span>Built with Hermes Agent</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
